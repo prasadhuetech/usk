@@ -1,0 +1,11 @@
+.env
+node_modules/
+# Python virtual environments
+backend/.venv/
+backend/.venv-image-to-layers/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.pyc

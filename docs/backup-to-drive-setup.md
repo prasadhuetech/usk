@@ -14,7 +14,7 @@ Backup To Drive uses the server-side Google OAuth web flow and Google Drive API.
 ```env
 GOOGLE_CLIENT_ID=your-web-client-id.apps.googleusercontent.com
 GOOGLE_CLIENT_SECRET=your-web-client-secret
-GOOGLE_DRIVE_REDIRECT_URI=http://localhost:5173/api/auth/google-drive/callback
+GOOGLE_DRIVE_REDIRECT_URI=https://ml0q45mm-5173.inc1.devtunnels.ms//api/auth/google-drive/callback
 ```
 
 For a non-default frontend origin, also set the existing backend `CLIENT_ORIGIN` to the allowed frontend origin(s) and `FRONTEND_URL` to the origin where the callback should return. The Drive session cookie is HTTP-only and SameSite protected; configure HTTPS in production.

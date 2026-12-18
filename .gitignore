@@ -28,6 +28,8 @@ dist-ssr
 server/.env
 .env.local
 .env.*.local
+.env.e2e
+frontend/.env.e2e
 .whatsapp_connection_store.json
 
 # User uploaded binary storage
